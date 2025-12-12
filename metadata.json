@@ -1,0 +1,7 @@
+{
+  "name": "LoveLink (缘定同城)",
+  "description": "A high-end local matchmaking application featuring card-style UI, strict verification processes, and wedding services.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
